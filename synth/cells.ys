@@ -1,0 +1,4 @@
+# Convert the Liberty cell functions to Verilog for gate-level simulation.
+read_liberty -ignore_miss_func build/sky130_pruned.lib
+proc
+write_verilog -noattr build/sky130_cells.v

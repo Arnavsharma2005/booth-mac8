@@ -1,0 +1,11 @@
+# Run with "make synth", which also prepares the pruned library.
+read_liberty -lib build/sky130_pruned.lib
+read_verilog rtl/booth_mult8.v rtl/mac8.v
+hierarchy -check -top mac8
+synth -top mac8 -flatten
+dfflibmap -liberty build/sky130_pruned.lib
+abc -liberty build/sky130_pruned.lib -D 10000
+opt_clean -purge
+check -assert
+tee -o build/area.rpt stat -liberty build/sky130_pruned.lib
+write_verilog -noattr -noexpr build/mac8_netlist.v

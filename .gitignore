@@ -1,0 +1,4 @@
+build/
+sky130.lib
+*.vcd
+runs/

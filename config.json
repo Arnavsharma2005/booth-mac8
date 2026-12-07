@@ -1,0 +1,9 @@
+{
+  "DESIGN_NAME": "mac8",
+  "VERILOG_FILES": ["dir::rtl/booth_mult8.v", "dir::rtl/mac8.v"],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10,
+  "PNR_SDC_FILE": "dir::synth/mac8.sdc",
+  "SIGNOFF_SDC_FILE": "dir::synth/mac8.sdc",
+  "FP_CORE_UTIL": 40
+}
